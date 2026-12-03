@@ -1,4 +1,7 @@
-![DeepLink Next · AI for Science](./deeplink-next.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeepLinkNext/.github/main/profile/deeplink-next-dark.png">
+  <img alt="DeepLink Next · AI for Science" src="https://raw.githubusercontent.com/DeepLinkNext/.github/main/profile/deeplink-next.png" width="1600">
+</picture>
 
 ## 面向 AI for Science 的开放算力基座
 
